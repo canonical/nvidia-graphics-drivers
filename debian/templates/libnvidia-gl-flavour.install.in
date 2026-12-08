@@ -1,5 +1,6 @@
 #AMD64_ONLY#NVIDIA-Linux/_nvngx.dll                                       #LIBDIR#/nvidia/wine
 #AMD64_ONLY#NVIDIA-Linux/nvngx.dll                                        #LIBDIR#/nvidia/wine
+#AMD64_ONLY#NVIDIA-Linux/nvngx_dlssg.dll                                   #LIBDIR#/nvidia/wine
 #AMD64_ONLY#NVIDIA-Linux/ngx-builtins/nvngx_dlssd.dll                     #LIBDIR#/nvidia/wine/ngx-builtins
 #AMD64_ONLY#NVIDIA-Linux/nvngx_update.exe                                 #LIBDIR#/nvidia/wine
 #I386_EXCLUDED#NVIDIA-Linux/nvidia-pcc                                       usr/bin
