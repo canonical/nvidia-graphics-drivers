@@ -1,8 +1,8 @@
-nvidia-graphics-drivers-595 (595.112.13-0ubuntu0.22.04.1) UNRELEASED; urgency=medium
+nvidia-graphics-drivers-595 (595.112.13-0ubuntu0.22.04.1) jammy; urgency=medium
 
   * New upstream version 595.112.13 (LP: #2191497)
 
- -- Jacob Martin <jacob.martin@canonical.com>  Wed, 09 Dec 2026 15:18:30 -0600
+ -- Jacob Martin <jacob.martin@canonical.com>  Wed, 09 Dec 2026 15:21:51 -0600
 
 nvidia-graphics-drivers-595 (595.112.07-0ubuntu0.22.04.1) jammy; urgency=medium
 
