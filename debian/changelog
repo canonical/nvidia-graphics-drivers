@@ -1,3 +1,9 @@
+nvidia-graphics-drivers-580 (580.196.11-0ubuntu0.26.10.1) UNRELEASED; urgency=medium
+
+  * New upstream version 580.196.11 (LP: #2191478)
+
+ -- Jacob Martin <jacob.martin@canonical.com>  Wed, 09 Dec 2026 11:13:01 -0600
+
 nvidia-graphics-drivers-580 (580.196.07-0ubuntu0.26.10.1) stonking; urgency=medium
 
   * New upstream version 580.196.07 (LP: #2174332)
