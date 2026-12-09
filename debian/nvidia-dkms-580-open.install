@@ -1,2 +1,2 @@
-debian/open-kernel/dkms.conf                    usr/src/nvidia-580.196.07
-debian/open-kernel/patches/*                    usr/src/nvidia-580.196.07/patches
+debian/open-kernel/dkms.conf                    usr/src/nvidia-580.196.11
+debian/open-kernel/patches/*                    usr/src/nvidia-580.196.11/patches
