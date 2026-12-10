@@ -1,8 +1,8 @@
-nvidia-graphics-drivers-620 (620.85.02-0ubuntu0.22.04.1) UNRELEASED; urgency=medium
+nvidia-graphics-drivers-620 (620.85.02-0ubuntu0.22.04.1) jammy; urgency=medium
 
   * New upstream version 620.85.02 (LP: #2180137)
 
- -- Jacob Martin <jacob.martin@canonical.com>  Thu, 10 Dec 2026 15:56:38 -0600
+ -- Jacob Martin <jacob.martin@canonical.com>  Thu, 10 Dec 2026 16:04:20 -0600
 
 nvidia-graphics-drivers-620 (620.73.04-0ubuntu0.22.04.1) jammy; urgency=medium
 
