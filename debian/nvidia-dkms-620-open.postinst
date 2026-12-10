@@ -9,7 +9,7 @@
 set -e
 
 PACKAGE_NAME=nvidia
-CVERSION=620.73.04
+CVERSION=620.85.02
 CVERSION=${CVERSION#*really.}
 
 
