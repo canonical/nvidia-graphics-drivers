@@ -1,3 +1,9 @@
+nvidia-graphics-drivers-620-server (620.70.10-0ubuntu0.22.04.1) UNRELEASED; urgency=medium
+
+  * New upstream version 620.70.10 (LP: #2191639)
+
+ -- Jacob Martin <jacob.martin@canonical.com>  Thu, 10 Dec 2026 16:00:55 -0600
+
 nvidia-graphics-drivers-620-server (620.70.06-0ubuntu0.22.04.1) jammy; urgency=medium
 
   * New upstream version 620.70.06 (LP: #2173936)
