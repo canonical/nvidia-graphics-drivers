@@ -125,9 +125,11 @@ case "$1" in
         if [ -x /usr/sbin/update-initramfs ]; then
             /usr/sbin/update-initramfs -u
 
-            if [ -n "$NEWEST_KERNEL" ] && [ ${CURRENT_KERNEL} != ${NEWEST_KERNEL} ]; then
-                # This can fail when dealing with a chroot see LP: #556653
-                /usr/sbin/update-initramfs -u -k $CURRENT_KERNEL
+            # A chroot shares the host kernel, which may not be installed here.
+            if [ -n "$NEWEST_KERNEL" ] &&
+               [ "$CURRENT_KERNEL" != "$NEWEST_KERNEL" ] &&
+               [ -d "/lib/modules/$CURRENT_KERNEL" ]; then
+                /usr/sbin/update-initramfs -u -k "$CURRENT_KERNEL"
             fi
         fi
 
